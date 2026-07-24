@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AniWatch - شاهد الكرتون والأنمي</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-play-circle"></i>
+                <span>AniWatch</span>
+            </div>
+            <nav class="nav">
+                <a href="#" class="nav-link active" data-category="home">الرئيسية</a>
+                <a href="#" class="nav-link" data-category="anime">أنمي</a>
+                <a href="#" class="nav-link" data-category="cartoon">كرتون</a>
+                <a href="#" class="nav-link" data-category="movies">أفلام</a>
+                <a href="#" class="nav-link" data-category="series">مسلسلات</a>
+            </nav>
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="ابحث عن أنمي أو كرتون..." id="searchInput">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo">
+                <i class="fas fa-play-circle"></i>
+                <span>AniWatch</span>
+            </div>
+            <button class="close-menu" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="mobile-nav">
+            <a href="#" class="mobile-nav-link active" data-category="home">
+                <i class="fas fa-home"></i> الرئيسية
+            </a>
+            <a href="#" class="mobile-nav-link" data-category="anime">
+                <i class="fas fa-film"></i> أنمي
+            </a>
+            <a href="#" class="mobile-nav-link" data-category="cartoon">
+                <i class="fas fa-magic"></i> كرتون
+            </a>
+            <a href="#" class="mobile-nav-link" data-category="movies">
+                <i class="fas fa-video"></i> أفلام
+            </a>
+            <a href="#" class="mobile-nav-link" data-category="series">
+                <i class="fas fa-list"></i> مسلسلات
+            </a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1920')"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1613376023733-0a73315d9b06?w=1920')"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1607604276583-4c35e1eef23e?w=1920')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-badge">جديد</span>
+            <h1 class="hero-title">استكشف عالم الأنمي والكرتون</h1>
+            <p class="hero-description">شاهد آلاف الحلقات من أفضل أنمي والكرتون المدبلج والمترجم بالعربية</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary" id="playHeroBtn">
+                    <i class="fas fa-play"></i>
+                    شاهد الآن
+                </button>
+                <button class="btn btn-secondary" id="detailsHeroBtn">
+                    <i class="fas fa-info-circle"></i>
+                    التفاصيل
+                </button>
+            </div>
+        </div>
+        <div class="hero-slider-controls">
+            <button class="slider-btn prev" id="prevSlide"><i class="fas fa-chevron-right"></i></button>
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+            <button class="slider-btn next" id="nextSlide"><i class="fas fa-chevron-left"></i></button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Trending Section -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-fire"></i>
+                    الأكثر مشاهدة
+                </h2>
+                <a href="#" class="view-all">عرض الكل <i class="fas fa-arrow-left"></i></a>
+            </div>
+            <div class="content-grid" id="trendingGrid">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- New Releases Section -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-star"></i>
+                    أحدث الإصدارات
+                </h2>
+                <a href="#" class="view-all">عرض الكل <i class="fas fa-arrow-left"></i></a>
+            </div>
+            <div class="content-grid" id="newReleasesGrid">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-th-large"></i>
+                    التصنيفات
+                </h2>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-category="action">
+                    <div class="category-icon"><i class="fas fa-fist-raised"></i></div>
+                    <h3>أكشن</h3>
+                    <span class="count">150+</span>
+                </div>
+                <div class="category-card" data-category="romance">
+                    <div class="category-icon"><i class="fas fa-heart"></i></div>
+                    <h3>رومانسي</h3>
+                    <span class="count">120+</span>
+                </div>
+                <div class="category-card" data-category="comedy">
+                    <div class="category-icon"><i class="fas fa-laugh"></i></div>
+                    <h3>كوميدي</h3>
+                    <span class="count">95+</span>
+                </div>
+                <div class="category-card" data-category="adventure">
+                    <div class="category-icon"><i class="fas fa-compass"></i></div>
+                    <h3>مغامرات</h3>
+                    <span class="count">130+</span>
+                </div>
+                <div class="category-card" data-category="fantasy">
+                    <div class="category-icon"><i class="fas fa-hat-wizard"></i></div>
+                    <h3>خيال</h3>
+                    <span class="count">110+</span>
+                </div>
+                <div class="category-card" data-category="horror">
+                    <div class="category-icon"><i class="fas fa-ghost"></i></div>
+                    <h3>رعب</h3>
+                    <span class="count">85+</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Anime Section -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <i class="fas fa-crown"></i>
+                    أنمي شائع
+                </h2>
+                <a href="#" class="view-all">عرض الكل <i class="fas fa-arrow-left"></i></a>
+            </div>
+            <div class="content-grid large" id="popularAnimeGrid">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Video Player Modal -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="video-player">
+                <div class="video-container">
+                    <video id="videoPlayer" controls>
+                        <source src="" type="video/mp4">
+                    </video>
+                </div>
+                <div class="video-info">
+                    <h3 id="videoTitle">عنوان الفيديو</h3>
+                    <div class="video-meta">
+                        <span><i class="fas fa-eye"></i> <span id="videoViews">0</span> مشاهدة</span>
+                        <span><i class="fas fa-calendar"></i> <span id="videoDate">2024</span></span>
+                        <span><i class="fas fa-clock"></i> <span id="videoDuration">00:00</span></span>
+                    </div>
+                    <p class="video-description" id="videoDescription"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-play-circle"></i>
+                    <span>AniWatch</span>
+                </div>
+                <p>منصتك المفضلة لمشاهدة أنمي والكرتون المدبلج والمترجم بالعربية</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-discord"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#">الرئيسية</a></li>
+                    <li><a href="#">أنمي</a></li>
+                    <li><a href="#">كرتون</a></li>
+                    <li><a href="#">أفلام</a></li>
+                    <li><a href="#">مسلسلات</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>التصنيفات</h4>
+                <ul>
+                    <li><a href="#">أكشن</a></li>
+                    <li><a href="#">رومانسي</a></li>
+                    <li><a href="#">كوميدي</a></li>
+                    <li><a href="#">مغامرات</a></li>
+                    <li><a href="#">خيال</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li><a href="#"><i class="fas fa-envelope"></i> info@aniwatch.com</a></li>
+                    <li><a href="#"><i class="fas fa-phone"></i> +966 50 000 0000</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AniWatch. جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
